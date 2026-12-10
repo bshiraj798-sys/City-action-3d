@@ -1,10 +1,132 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>City Action 3D</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>City Action 3D</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background:#080d18;
+  color:white;
+  font-family:Arial,sans-serif;
+}
+header{
+  padding:22px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#101a2b;
+}
+.logo{font-size:23px;font-weight:bold;color:#ff6b35}
+nav a{color:white;text-decoration:none;margin-left:15px}
+.hero{
+  text-align:center;
+  padding:90px 20px;
+  background:linear-gradient(135deg,#142a48,#351c32,#080d18);
+}
+.hero h1{font-size:42px;color:#ff713d;margin-bottom:18px}
+.hero p{font-size:18px;color:#d5dbea;line-height:1.7}
+.btn{
+  display:inline-block;
+  margin-top:28px;
+  padding:14px 28px;
+  background:#ff6538;
+  color:white;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:bold;
+}
+section{padding:55px 8%;text-align:center}
+h2{font-size:30px;margin-bottom:22px;color:#ff7547}
+.about{color:#cbd5e1;line-height:1.8;max-width:700px;margin:auto}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:18px;
+  margin-top:30px;
+}
+.card{
+  background:#142238;
+  padding:28px 15px;
+  border-radius:12px;
+  border:1px solid #293b56;
+}
+.card h3{color:#ff8a55;margin:12px 0}
+.card p{color:#cbd5e1;line-height:1.6}
+footer{
+  text-align:center;
+  padding:25px;
+  background:#101a2b;
+  color:#9caec5;
+}
+@media(max-width:500px){
+  .hero h1{font-size:32px}
+  nav a{margin-left:8px;font-size:13px}
+}
+</style>
 </head>
 <body>
-  <h1>Welcome to City Action 3D</h1>
-  <p>Our 3D action game is coming soon!</p>
+
+<header>
+  <div class="logo">🎮 CITY ACTION 3D</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>CITY ACTION 3D</h1>
+  <p>An Open World City Adventure Is Coming Soon!</p>
+  <p>Explore cities, drive vehicles and enjoy exciting missions.</p>
+  <a class="btn" href="#about">EXPLORE GAME</a>
+</div>
+
+<section id="about">
+  <h2>ABOUT THE GAME</h2>
+  <p class="about">
+    Welcome to City Action 3D! Explore a huge fictional world,
+    discover different cities, drive cars and bikes, and complete
+    exciting missions. Our adventure is under development.
+  </p>
+</section>
+
+<section id="features">
+  <h2>GAME FEATURES</h2>
+  <div class="cards">
+    <div class="card">
+      <div style="font-size:35px">🌆</div>
+      <h3>Open World</h3>
+      <p>Explore a large fictional city world.</p>
+    </div>
+    <div class="card">
+      <div style="font-size:35px">🚗</div>
+      <h3>Vehicles</h3>
+      <p>Drive cars and ride bikes.</p>
+    </div>
+    <div class="card">
+      <div style="font-size:35px">🎯</div>
+      <h3>Missions</h3>
+      <p>Take on exciting city missions.</p>
+    </div>
+    <div class="card">
+      <div style="font-size:35px">🏙️</div>
+      <h3>City Life</h3>
+      <p>Discover new places and adventures.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>COMING SOON</h2>
+  <p class="about">City Action 3D is currently in development. Stay tuned!</p>
+</section>
+
+<footer>
+  © 2026 City Action 3D. All Rights Reserved.
+</footer>
+
 </body>
 </html>
